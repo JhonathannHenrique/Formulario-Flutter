@@ -77,5 +77,6 @@ Após o preenchimento bem-sucedido, um `AlertDialog` é apresentado ao usuário 
 
 ## 👥 Desenvolvedores
 
-- [Nome do Aluno 1]
-- [Nome do Aluno 2]
+- Jhonathan Henrique · [jhonathanhenrique.com.br](https://jhonathanhenrique.com.br) · [LinkedIn](https://www.linkedin.com/in/jhonathannhenrique/)
+
+Documentação completa e atualizada no [README da raiz do repositório](../README.md).
